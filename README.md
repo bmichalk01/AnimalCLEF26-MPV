@@ -68,7 +68,7 @@ The final submission contains predicted cluster labels for all 2,409 test images
 ## Repository Contents
 
 - `mpv-final.ipynb` — Complete implementation of the solution.
-- `submission.csv` — Final predicted identity clusters.
+- `MPV_SP.pdf` — Presentation.
 - `README.md` — Project description and instructions.
 
 ## How to Run
